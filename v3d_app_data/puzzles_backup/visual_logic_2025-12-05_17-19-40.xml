@@ -1,0 +1,122 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="19.999999999999773" scrolly="20" scale="0.9"></tab>
+  <tab name="New Tab" type="CommonTab" active="true" scrollx="-56.89413264840073" scrolly="19.999999999999943" scale="0.9">
+    <variables xmlns="https://developers.google.com/blockly/xml">
+      <variable id="%I)i::N,KKmfC,F4|K3U">stop</variable>
+      <variable id="NjZPB6JTbX@Ksg%4Rao*">video</variable>
+    </variables>
+    <block xmlns="https://developers.google.com/blockly/xml" type="variables_set" id="b9D}lbT}Nk?8[u!U#|H1" x="130" y="90">
+      <field name="VAR" id="%I)i::N,KKmfC,F4|K3U">stop</field>
+      <value name="VALUE">
+        <block type="text" id=":pe0X/41Z=XwlJAEGW4Q">
+          <field name="TEXT">ON</field>
+        </block>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="variables_set" id="ZQ8S_bNZ+0ko%n_tLMcG" x="130" y="190">
+      <field name="VAR" id="NjZPB6JTbX@Ksg%4Rao*">video</field>
+      <value name="VALUE">
+        <block type="loadVideo" id="dPo/*^@bqSsA:8ZYpwNy">
+          <value name="URL">
+            <shadow type="text" id="Dl-c|,sIdyyj;Z:FO8[$">
+              <field name="TEXT">https://raw.githack.com/jessicaaguiar22/video/main/WhatsApp%20Video%202025-12-05%20at%202.53.00%20PM.mp4</field>
+            </shadow>
+          </value>
+        </block>
+      </value>
+      <next>
+        <block type="whenClicked" id="#ft:L8t8c,v-Bo*b:M_J" inline="false">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+          <field name="X_RAY">FALSE</field>
+          <field name="DOUBLE_CLICK">FALSE</field>
+          <field name="LEFT_BUTTON">TRUE</field>
+          <field name="MIDDLE_BUTTON">TRUE</field>
+          <field name="RIGHT_BUTTON">TRUE</field>
+          <value name="VALUE">
+            <shadow type="objectList" id="Sy:#n(i;O9t-aF#@:5Sz">
+              <field name="FIELDNAME">video 3</field>
+            </shadow>
+          </value>
+          <statement name="DO">
+            <block type="controls_ifelse" id="@i=x{cVOV%{0/U,c~o(S">
+              <value name="IF0">
+                <block type="logic_compare" id="DTRDZ`DsQp.*lb),C[l[">
+                  <field name="OP">EQ</field>
+                  <value name="A">
+                    <block type="variables_get" id="}Obx@W+cU+ic+t-|UCjQ">
+                      <field name="VAR" id="%I)i::N,KKmfC,F4|K3U">stop</field>
+                    </block>
+                  </value>
+                  <value name="B">
+                    <block type="text" id="bqd.YfYKs}Iw{mZS$QC;">
+                      <field name="TEXT">ON</field>
+                    </block>
+                  </value>
+                </block>
+              </value>
+              <statement name="DO0">
+                <block type="replaceTexture" id="WW~(oPIlmb7P,CDLJ/0?">
+                  <mutation xmlns="http://www.w3.org/1999/xhtml" enabledoslot="false" flextexinput="false" notexsharing="false"></mutation>
+                  <field name="OLD_TEX_NAME">WhatsApp Image 2025-12-05 at 2.48.58 PM (2).jpeg</field>
+                  <value name="MATERIAL">
+                    <shadow type="materialList" id="-u%yj;;M-1I}qimPrrRq">
+                      <field name="FIELDNAME">image.002</field>
+                    </shadow>
+                  </value>
+                  <value name="NEW_TEX_URL">
+                    <shadow type="text" id="|YJA]%Dl}Ml]}c_n22{B">
+                      <field name="TEXT">newTexture.png</field>
+                    </shadow>
+                    <block type="variables_get" id="7{vUR6~=bZ`/)f?O`/RK">
+                      <field name="VAR" id="NjZPB6JTbX@Ksg%4Rao*">video</field>
+                    </block>
+                  </value>
+                  <next>
+                    <block type="playSound" id="*CN_`Gw3ZR]WBcMqbuVE">
+                      <field name="LOOP">FALSE</field>
+                      <value name="VALUE">
+                        <block type="variables_get" id="LAo^8|#.}S`l-uoYv?tu">
+                          <field name="VAR" id="NjZPB6JTbX@Ksg%4Rao*">video</field>
+                        </block>
+                      </value>
+                      <next>
+                        <block type="variables_set" id="6`(R}i^^Wl4DMQ_Ub6Mo">
+                          <field name="VAR" id="%I)i::N,KKmfC,F4|K3U">stop</field>
+                          <value name="VALUE">
+                            <block type="text" id="`~`1PYd$azPyLsG:jh4J">
+                              <field name="TEXT">OFF</field>
+                            </block>
+                          </value>
+                        </block>
+                      </next>
+                    </block>
+                  </next>
+                </block>
+              </statement>
+              <statement name="ELSE">
+                <block type="pauseSound" id="zKF4+K050~2W|eE:%Ajg">
+                  <value name="VALUE">
+                    <block type="variables_get" id="?i2;73ThPI+ENxB+z@sG">
+                      <field name="VAR" id="NjZPB6JTbX@Ksg%4Rao*">video</field>
+                    </block>
+                  </value>
+                  <next>
+                    <block type="variables_set" id="rZVf[=HzwdBnqr6sMn@*">
+                      <field name="VAR" id="%I)i::N,KKmfC,F4|K3U">stop</field>
+                      <value name="VALUE">
+                        <block type="text" id="+c/DZ]{jt#Q.73t2$Jlk">
+                          <field name="TEXT">ON</field>
+                        </block>
+                      </value>
+                    </block>
+                  </next>
+                </block>
+              </statement>
+            </block>
+          </statement>
+        </block>
+      </next>
+    </block>
+  </tab>
+  <editorsettings viewport-x="898.8" viewport-y="37" viewport-w="611.2" viewport-h="369" viewport-hidden="false" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>
